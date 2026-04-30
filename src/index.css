@@ -1889,43 +1889,43 @@
 
 :root {
   --font-size: 16px;
-  --background: #e8e0d5;
-  --foreground: #2a2a2a;
-  --card: #d6cec3cc;
-  --card-foreground: #2a2a2a;
-  --popover: #e8e0d5;
-  --popover-foreground: #2a2a2a;
-  --primary: #3a3a3a;
-  --primary-foreground: #e8e0d5;
-  --secondary: #6b6b6b;
-  --secondary-foreground: #e8e0d5;
-  --muted: #2a2a2a1a;
-  --muted-foreground: #2a2a2a99;
-  --accent: #4a4a4a;
-  --accent-foreground: #e8e0d5;
+  --background: #1a1a1a;
+  --foreground: #e8e0d5;
+  --card: #242424cc;
+  --card-foreground: #e8e0d5;
+  --popover: #1a1a1a;
+  --popover-foreground: #e8e0d5;
+  --primary: #c8b89a;
+  --primary-foreground: #1a1a1a;
+  --secondary: #8a7f72;
+  --secondary-foreground: #1a1a1a;
+  --muted: #e8e0d51a;
+  --muted-foreground: #e8e0d599;
+  --accent: #b0a090;
+  --accent-foreground: #1a1a1a;
   --destructive: #c0392b;
   --destructive-foreground: #e8e0d5;
-  --border: #2a2a2a26;
-  --input: #2a2a2a1a;
-  --input-background: #2a2a2a0d;
-  --switch-background: #2a2a2a33;
+  --border: #e8e0d526;
+  --input: #e8e0d51a;
+  --input-background: #e8e0d50d;
+  --switch-background: #e8e0d533;
   --font-weight-medium: 600;
   --font-weight-normal: 400;
-  --ring: #4a4a4a;
-  --chart-1: #3a3a3a;
-  --chart-2: #6b6b6b;
-  --chart-3: #8a7f72;
-  --chart-4: #5a5a5a;
-  --chart-5: #c8b89a;
+  --ring: #c8b89a;
+  --chart-1: #c8b89a;
+  --chart-2: #8a7f72;
+  --chart-3: #b0a090;
+  --chart-4: #d6cec3;
+  --chart-5: #6b6259;
   --radius: .5rem;
-  --sidebar: #ddd5c8;
-  --sidebar-foreground: #2a2a2a;
-  --sidebar-primary: #3a3a3a;
-  --sidebar-primary-foreground: #e8e0d5;
-  --sidebar-accent: #2a2a2a1a;
-  --sidebar-accent-foreground: #2a2a2a;
-  --sidebar-border: #2a2a2a26;
-  --sidebar-ring: #4a4a4a;
+  --sidebar: #242424;
+  --sidebar-foreground: #e8e0d5;
+  --sidebar-primary: #c8b89a;
+  --sidebar-primary-foreground: #1a1a1a;
+  --sidebar-accent: #e8e0d51a;
+  --sidebar-accent-foreground: #e8e0d5;
+  --sidebar-border: #e8e0d526;
+  --sidebar-ring: #c8b89a;
 }
 
 .dark {
@@ -1993,9 +1993,9 @@ html {
 .glass-card {
   -webkit-backdrop-filter: blur(20px);
   backdrop-filter: blur(20px);
-  background: #d6cec399;
-  border: 1px solid #2a2a2a1a;
-  box-shadow: 0 8px 32px #2a2a2a1a;
+  background: #24242499;
+  border: 1px solid #e8e0d51a;
+  box-shadow: 0 8px 32px #0000005e;
 }
 
 .glow-accent {
